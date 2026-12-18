@@ -77,17 +77,17 @@
     "url": "https://github.com/alexbroh/domovoi/issues"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.131.0",
+    "@anthropic-ai/sdk": "^0.133.0",
     "openai": "^7.27.0",
     "tiktoken": "^1.0.22"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
-    "@biomejs/biome": "^2.5.15",
+    "@biomejs/biome": "^2.6.2",
     "@changesets/cli": "^2.31.0",
     "@types/node": "^25.9.1",
     "@vitest/coverage-v8": "^4.1.8",
-    "knip": "^6.39.0",
+    "knip": "^6.42.1",
     "publint": "^0.3.25",
     "tsup": "^8.5.1",
     "tsx": "^4.23.15",

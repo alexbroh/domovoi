@@ -86,7 +86,7 @@
     "@biomejs/biome": "^2.6.2",
     "@changesets/cli": "^2.31.0",
     "@types/node": "^25.9.1",
-    "@vitest/coverage-v8": "^4.1.8",
+    "@vitest/coverage-v8": "^5.0.3",
     "knip": "^6.42.1",
     "publint": "^0.3.25",
     "tsup": "^8.5.1",

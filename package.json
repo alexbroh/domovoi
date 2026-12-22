@@ -89,7 +89,7 @@
     "@vitest/coverage-v8": "^5.0.3",
     "knip": "^6.42.1",
     "publint": "^0.3.25",
-    "tsup": "^8.5.1",
+    "tsup": "^9.0.0",
     "tsx": "^4.23.15",
     "typescript": "^7.1.2",
     "vitest": "^5.0.3"

@@ -78,7 +78,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.133.0",
-    "openai": "^7.27.0",
+    "openai": "^7.82.1",
     "tiktoken": "^1.0.22"
   },
   "devDependencies": {
